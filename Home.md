@@ -1,3 +1,4 @@
 Welcome to the Evidencia_Consultorio wiki!
 # Acerca de:
-Aplicación 
+Aplicación Administración de Consultorio.
+La aplicación 
