@@ -38,6 +38,6 @@ El programa se ejecuta a través del método main en la clase SistemaAdministrac
 
 Diagrama de flujo
 
-![]([![Diagramas-de-flujo.jpg](https://i.postimg.cc/6Q9b07BX/Diagramas-de-flujo.jpg)](https://postimg.cc/4YS14xKL))
+![Diagramas de flujo](https://github.com/user-attachments/assets/160c6410-0830-466d-a64f-46a9f036626e)
 
 
