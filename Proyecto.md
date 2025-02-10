@@ -36,4 +36,8 @@ El programa se ejecuta a través del método main en la clase SistemaAdministrac
 3.	Crear cita: Solicita al usuario ingresar el ID de la cita, el ID del doctor, el ID del paciente y la fecha y hora de la cita, y la agrega al sistema.
 4.	Salir: Termina la ejecución del programa.
 
+Diagrama de flujo
+
+![]([![Diagramas-de-flujo.jpg](https://i.postimg.cc/6Q9b07BX/Diagramas-de-flujo.jpg)](https://postimg.cc/4YS14xKL))
+
 
