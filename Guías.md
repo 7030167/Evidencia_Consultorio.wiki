@@ -1,5 +1,11 @@
 # Configuracón
 
+1. Instala [[JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html).
+
+2. Puedes clonar el repositorio del proyecto:
+
+git clone <//.git>https://github.com/7030167/Evidencia_Consultorio.git
+cd <>
 
 # Ejecución del Programa
 
