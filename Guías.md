@@ -2,7 +2,7 @@
 
 1. Instala [[JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html).
 
-2. Puedes clonar el repositorio del proyecto:
+2. Despues de configurar el entorno de desarrollo puedes clonar el repositorio del proyecto en Github:
 
 git clone <//.git>https://github.com/7030167/Evidencia_Consultorio.git
 cd <SistemaAdministracionCitas>
