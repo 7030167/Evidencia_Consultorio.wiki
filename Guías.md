@@ -12,7 +12,7 @@ https://www.oracle.com/mx/java/technologies/javase/javase8-archive-downloads.htm
 
 3. Conocer el comando básico: Para ejecutar un archivo .JAR, usa el siguiente comando en tu terminal o línea de comandos:
 
-java -jar nombreDelArchivo.jar
+ java -jar nombreDelArchivo.jar
 
 4. Permisos adecuados: Asegúrate de tener los permisos necesarios en tu sistema para ejecutar archivos .JAR.
 
