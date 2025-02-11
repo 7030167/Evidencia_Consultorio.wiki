@@ -17,7 +17,7 @@ Paciente: Representa a un paciente en el sistema.
 CLASE CITA
 
 Cita: Representa una cita en el sistema.
-•	Atributos: id, idDoctor, idPaciente, fechaHora.
+•	Atributos: id, idDoctor, idPaciente, fechaHora, Nombre paciente, Nombre doctor, Especialidad
 
 •	Métodos: Getters para obtener los valores de los atributos.
 
