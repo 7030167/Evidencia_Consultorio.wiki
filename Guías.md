@@ -5,7 +5,7 @@
 2. Puedes clonar el repositorio del proyecto:
 
 git clone <//.git>https://github.com/7030167/Evidencia_Consultorio.git
-cd <>
+cd <SistemaAdministracionCitas>
 
 # Ejecución del Programa
 
